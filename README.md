@@ -1,5 +1,10 @@
 # Stowmark Observability
 
+[![CI](https://github.com/bruli-lab/stowmark-observability/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/bruli-lab/stowmark-observability/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/bruli-lab/stowmark-observability?display_name=tag)](https://github.com/bruli-lab/stowmark-observability/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/bruli-lab/stowmark-observability/total)](https://github.com/bruli-lab/stowmark-observability/releases)
+[![License](https://img.shields.io/github/license/bruli-lab/stowmark-observability)](https://github.com/bruli-lab/stowmark-observability/blob/main/LICENSE)
+
 Stowmark Observability is a self-contained monitoring stack for
 [Stowmark](https://github.com/bruli-lab/stowmark). It receives OpenTelemetry
 logs, metrics, and traces from the Stowmark CLI and provides a preconfigured
