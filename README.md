@@ -528,3 +528,7 @@ When a release is required, the GitHub Actions workflow:
 5. builds `stowmark-observability-<version>.tgz`;
 6. creates the Git tag and GitHub Release;
 7. attaches both packages to the release.
+
+## Author
+
+Created and maintained by [bruli](https://me.bru-li.me).
